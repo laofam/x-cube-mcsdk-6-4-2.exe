@@ -1,6 +1,7 @@
 # X-CUBE-MCSDK 两版本技术对比分析（6.4.2 标准版 vs 6.3.0-FUL）
 
 > 技术视角专项分析。基于对两个安装包的完整解包与逐文件比对（约 4400 个文件/包），数据全部来自实测。本文只讨论技术内容。
+> 6.3.0-FUL： https://www.st.com/content/ccc/resource/technical/software/middleware/group0/ad/c7/2e/eb/70/68/45/67/x-cube-mcsdk-6-3-0/files/x-cube-mcsdk-ful.zip/jcr:content/translations/en.x-cube-mcsdk-ful.zip
 
 ## 0. 核查对象与方法
 
