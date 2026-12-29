@@ -1,0 +1,97 @@
+/* impedcorr.h */
+
+#ifndef _IMPEDCORR_H_
+#define _IMPEDCORR_H_
+
+#include "fixpmath.h"
+#include <stddef.h>
+
+typedef struct _IMPEDCORR_Params_
+{
+    float_t		voltageFilterPole_rps;
+    float_t		cycleFreq_Hz;
+    float_t		fullScaleFreq_Hz;
+    float_t     KsampleDelay;
+	float_t		fullScaleCurrent_A;
+	float_t		fullScaleVoltage_V;
+} IMPEDCORR_Params;
+
+
+#define IMPEDCORR_SIZE_WORDS		(60)	/* Size in words, plus a margin */
+typedef struct _IMPEDCORR_Obj_
+{
+    float_t cycleFreq_Hz;
+    float_t fullScaleFreq_Hz;
+    float_t fullScaleCurrent_A;
+    float_t fullScaleVoltage_V;
+
+    fixp30_t voltagePole_Ts;
+    fixp29_t voltagePole_timeconst;
+    fixp30_t KsampleDelay;
+    FIXP_scaled_t Rs_fps;
+    FIXP_scaled_t Ls_fps;
+    float_t L_fullscale;
+    float_t R_fullscale;
+    float_t L_actual;
+    float_t R_actual;
+
+    float_t VoltageFilterPole_rps_actual;
+
+    Currents_Iab_t Iab_prev;
+    Voltages_Uab_t Uab_prev;
+    Currents_Iab_t Iab_lp;
+    Voltages_Uab_t Emf_lp;
+    Voltages_Uab_t Uab_lp;
+
+
+    Voltages_Uab_t Emf;
+
+} IMPEDCORR_Obj;
+
+/* The contents of this structure are not part of the public API of the Motor Control SDK;
+ * the public impedcorr.h ships an opaque placeholder of the same size. */
+
+
+
+
+
+
+
+
+
+
+typedef IMPEDCORR_Obj* IMPEDCORR_Handle;
+
+/* Initialization */
+
+extern IMPEDCORR_Handle IMPEDCORR_init(void *pMemory, const size_t size);
+
+extern void IMPEDCORR_setParams(IMPEDCORR_Handle pHandle, const IMPEDCORR_Params *pParams);
+
+/* Functional */
+extern Voltages_Uab_t IMPEDCORR_run(IMPEDCORR_Handle pHandle,
+    const Currents_Iab_t* pIab_pu,
+    const Voltages_Uab_t* pUab_pu,
+    const fixp30_t       Fe_pu
+);
+
+/* Accessors */
+extern void IMPEDCORR_getEmf_ab_pu(const IMPEDCORR_Handle pHandle, Voltages_Uab_t *pEmf_ab);
+extern void IMPEDCORR_getEmf_ab_filt_pu(const IMPEDCORR_Handle pHandle, Voltages_Uab_t *pE_ab);
+extern Voltages_Uab_t IMPEDCORR_getEmf_ab_filt(const IMPEDCORR_Handle pHandle);
+extern void IMPEDCORR_getIab_filt_pu(const IMPEDCORR_Handle pHandle, Currents_Iab_t *pIab_filt);
+extern Currents_Iab_t IMPEDCORR_getIab_filt(const IMPEDCORR_Handle pHandle);
+extern float_t IMPEDCORR_getKSampleDelay(const IMPEDCORR_Handle pHandle);
+extern float_t IMPEDCORR_getLs_si(const IMPEDCORR_Handle pHandle);
+extern FIXP_scaled_t IMPEDCORR_getRs_pu_fps(const IMPEDCORR_Handle pHandle);
+extern float_t IMPEDCORR_getRs_si(const IMPEDCORR_Handle pHandle);
+extern Voltages_Uab_t IMPEDCORR_getUab_filt(const IMPEDCORR_Handle pHandle);
+extern float_t IMPEDCORR_getVoltageFilterPole_rps(const IMPEDCORR_Handle pHandle);
+extern void IMPEDCORR_setKSampleDelay(IMPEDCORR_Handle pHandle, const float_t value);
+extern void IMPEDCORR_setLs(IMPEDCORR_Handle pHandle, const fixp_t Ls_pu, const fixpFmt_t fmt);
+extern void IMPEDCORR_setLs_si(IMPEDCORR_Handle pHandle, const float_t Ls_H);
+extern void IMPEDCORR_setRs(IMPEDCORR_Handle pHandle, const fixp_t Rs_pu, const fixpFmt_t fmt);
+extern void IMPEDCORR_setRs_si(IMPEDCORR_Handle pHandle, const float_t Rs_Ohm);
+extern void IMPEDCORR_setVoltageFilterPole_rps(IMPEDCORR_Handle pHandle, const float_t voltageFilterPole_rps);
+
+#endif /* _IMPEDCORR_H_ */

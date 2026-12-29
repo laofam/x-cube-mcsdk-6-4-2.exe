@@ -1,0 +1,12 @@
+DIFFER .debug_loc                          2275 /  2302 bytes, 689 differing bytes
+DIFFER .debug_info                         3736 /  3740 bytes, 1150 differing bytes
+DIFFER .debug_str                          2528 /  2528 bytes, 68 differing bytes
+DIFFER .comment                             304 /   236 bytes, 147 differing bytes
+DIFFER .rel.debug_loc                       472 /   480 bytes, 50 differing bytes, relocations differ
+DIFFER .rel.debug_info                     2704 /  2712 bytes, 196 differing bytes, relocations differ
+sections identical: 89, different: 6 (of 95)
+symbols identical (147)
+line-table entries (file,line) with differing columns: 0 of 206
+DIE #0: orig ('compile_unit', '../source/rstemp/source\\\\rstemp.c', None, None, None, None, None, None) | built ('compile_unit', '../source/rstemp/source/rstemp.c', None, None, None, None, None, None)
+DWARF DIEs differing: 1 (counts 313 / 313)
+whole file: 30412 / 30392 bytes, 17157 differing bytes -> different

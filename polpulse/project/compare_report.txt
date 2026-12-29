@@ -1,0 +1,8 @@
+DIFFER .debug_str                          1884 /  1884 bytes, 2 differing bytes
+DIFFER .comment                              69 /    69 bytes, 1 differing bytes
+sections identical: 105, different: 2 (of 107)
+symbols identical (102)
+line-table entries (file,line) with differing columns: 0 of 121
+DIE #0: orig ('compile_unit', '../source/polpulse/source\\\\polpulse.c', None, None, None, None, None, None) | built ('compile_unit', '../source/polpulse/source/polpulse.c', None, None, None, None, None, None)
+DWARF DIEs differing: 1 (counts 225 / 225)
+whole file: 23460 / 23460 bytes, 3 differing bytes -> different

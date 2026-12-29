@@ -1,0 +1,8 @@
+DIFFER .debug_str                          1384 /  1384 bytes, 2 differing bytes
+DIFFER .comment                              69 /    69 bytes, 1 differing bytes
+sections identical: 58, different: 2 (of 60)
+symbols identical (61)
+line-table entries (file,line) with differing columns: 0 of 79
+DIE #0: orig ('compile_unit', '../source/impedcorr/source\\\\impedcorr.c', None, None, None, None, None, None) | built ('compile_unit', '../source/impedcorr/source/impedcorr.c', None, None, None, None, None, None)
+DWARF DIEs differing: 1 (counts 161 / 161)
+whole file: 16464 / 16464 bytes, 3 differing bytes -> different

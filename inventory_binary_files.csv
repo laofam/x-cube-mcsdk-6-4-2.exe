@@ -1,0 +1,383 @@
+path,kind,licence_class,licence_header,size_bytes
+MCSDK/MCLib/Any/Inc/bemf_speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,2424
+MCSDK/MCLib/Any/Inc/bus_voltage_sensor.h,header,source available,SLA0044 (Ultimate Liberty) header,4510
+MCSDK/MCLib/Any/Inc/circle_limitation.h,header,source available,SLA0044 (Ultimate Liberty) header,2153
+MCSDK/MCLib/Any/Inc/cordic_defs.h,header,source available,SLA0044 (Ultimate Liberty) header,12953
+MCSDK/MCLib/Any/Inc/cos_tab_128.h,header,source available,SLA0044 (Ultimate Liberty) header,2565
+MCSDK/MCLib/Any/Inc/data_scope.h,header,source available,SLA0044 (Ultimate Liberty) header,4421
+MCSDK/MCLib/Any/Inc/datalog.h,header,source available,SLA0044 (Ultimate Liberty) header,4090
+MCSDK/MCLib/Any/Inc/digital_output.h,header,source available,SLA0044 (Ultimate Liberty) header,2748
+MCSDK/MCLib/Any/Inc/enc_align_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,5222
+MCSDK/MCLib/Any/Inc/encoder_speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,5120
+MCSDK/MCLib/Any/Inc/esc.h,header,source available,SLA0044 (Ultimate Liberty) header,2859
+MCSDK/MCLib/Any/Inc/feed_forward_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,5836
+MCSDK/MCLib/Any/Inc/fixpmath.h,header,source available,SLA0044 (Ultimate Liberty) header,16475
+MCSDK/MCLib/Any/Inc/fixpmath_types.h,header,source available,SLA0044 (Ultimate Liberty) header,2446
+MCSDK/MCLib/Any/Inc/fixpmpyxufloat.h,header,source available,SLA0044 (Ultimate Liberty) header,3842
+MCSDK/MCLib/Any/Inc/flux_weakening_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,6513
+MCSDK/MCLib/Any/Inc/gap_gate_driver_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,29694
+MCSDK/MCLib/Any/Inc/hall_speed_pos_fdbk_sixstep.h,header,source available,SLA0044 (Ultimate Liberty) header,9929
+MCSDK/MCLib/Any/Inc/hso.h,header,source available,SLA0044 (Ultimate Liberty) header,5281
+MCSDK/MCLib/Any/Inc/impedcorr.h,header,source available,SLA0044 (Ultimate Liberty) header,3447
+MCSDK/MCLib/Any/Inc/inrush_current_limiter.h,header,source available,SLA0044 (Ultimate Liberty) header,4383
+MCSDK/MCLib/Any/Inc/ipd_sixstep.h,header,source available,SLA0044 (Ultimate Liberty) header,8463
+MCSDK/MCLib/Any/Inc/math_defs.h,header,source available,SLA0044 (Ultimate Liberty) header,5314
+MCSDK/MCLib/Any/Inc/mathlib.h,header,source available,SLA0044 (Ultimate Liberty) header,1481
+MCSDK/MCLib/Any/Inc/max_torque_per_ampere.h,header,source available,SLA0044 (Ultimate Liberty) header,2307
+MCSDK/MCLib/Any/Inc/mc_cordic.h,header,source available,SLA0044 (Ultimate Liberty) header,5927
+MCSDK/MCLib/Any/Inc/mc_polpulse.h,header,source available,SLA0044 (Ultimate Liberty) header,3099
+MCSDK/MCLib/Any/Inc/mcp.h,header,source available,SLA0044 (Ultimate Liberty) header,4717
+MCSDK/MCLib/Any/Inc/mcpa.h,header,source available,SLA0044 (Ultimate Liberty) header,3967
+MCSDK/MCLib/Any/Inc/mcptl.h,header,source available,SLA0044 (Ultimate Liberty) header,2335
+MCSDK/MCLib/Any/Inc/mp_hall_tuning.h,header,source available,SLA0044 (Ultimate Liberty) header,7673
+MCSDK/MCLib/Any/Inc/mp_one_touch_tuning.h,header,source available,SLA0044 (Ultimate Liberty) header,13745
+MCSDK/MCLib/Any/Inc/mp_self_com_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,21331
+MCSDK/MCLib/Any/Inc/ntc_temperature_sensor.h,header,source available,SLA0044 (Ultimate Liberty) header,5605
+MCSDK/MCLib/Any/Inc/open_loop.h,header,source available,SLA0044 (Ultimate Liberty) header,3805
+MCSDK/MCLib/Any/Inc/otf_sixstep.h,header,source available,SLA0044 (Ultimate Liberty) header,5075
+MCSDK/MCLib/Any/Inc/oversampling.h,header,source available,SLA0044 (Ultimate Liberty) header,5190
+MCSDK/MCLib/Any/Inc/pid_regulator.h,header,source available,SLA0044 (Ultimate Liberty) header,14701
+MCSDK/MCLib/Any/Inc/pidreg_current.h,header,source available,SLA0044 (Ultimate Liberty) header,2346
+MCSDK/MCLib/Any/Inc/pidreg_speed.h,header,source available,SLA0044 (Ultimate Liberty) header,3442
+MCSDK/MCLib/Any/Inc/pidregdqx_current.h,header,source available,SLA0044 (Ultimate Liberty) header,5448
+MCSDK/MCLib/Any/Inc/polpulse.h,header,source available,SLA0044 (Ultimate Liberty) header,4144
+MCSDK/MCLib/Any/Inc/potentiometer.h,header,source available,SLA0044 (Ultimate Liberty) header,5792
+MCSDK/MCLib/Any/Inc/pqd_motor_power_measurement.h,header,source available,SLA0044 (Ultimate Liberty) header,3015
+MCSDK/MCLib/Any/Inc/profiler.h,header,source available,SLA0044 (Ultimate Liberty) header,8494
+MCSDK/MCLib/Any/Inc/profiler_fluxestim.h,header,source available,SLA0044 (Ultimate Liberty) header,4566
+MCSDK/MCLib/Any/Inc/profiler_handle.h,header,source available,SLA0044 (Ultimate Liberty) header,1105
+MCSDK/MCLib/Any/Inc/profiler_impedest.h,header,source available,SLA0044 (Ultimate Liberty) header,2775
+MCSDK/MCLib/Any/Inc/r_divider_bus_voltage_sensor.h,header,source available,SLA0044 (Ultimate Liberty) header,4017
+MCSDK/MCLib/Any/Inc/ramp_ext_mngr.h,header,source available,SLA0044 (Ultimate Liberty) header,2741
+MCSDK/MCLib/Any/Inc/revup_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,14440
+MCSDK/MCLib/Any/Inc/revup_ctrl_sixstep.h,header,source available,SLA0044 (Ultimate Liberty) header,14135
+MCSDK/MCLib/Any/Inc/rsest.h,header,source available,SLA0044 (Ultimate Liberty) header,8578
+MCSDK/MCLib/Any/Inc/rstemp.h,header,no licence header (package licence applies),none,3020
+MCSDK/MCLib/Any/Inc/speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,8875
+MCSDK/MCLib/Any/Inc/speed_pos_fdbk_sixstep.h,header,source available,SLA0044 (Ultimate Liberty) header,5486
+MCSDK/MCLib/Any/Inc/speed_potentiometer.h,header,source available,SLA0044 (Ultimate Liberty) header,4756
+MCSDK/MCLib/Any/Inc/sto_cordic_speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,13335
+MCSDK/MCLib/Any/Inc/sto_pll_speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,19962
+MCSDK/MCLib/Any/Inc/sto_speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,2889
+MCSDK/MCLib/Any/Inc/trajectory_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,7657
+MCSDK/MCLib/Any/Inc/usart_aspep_driver.h,header,source available,SLA0044 (Ultimate Liberty) header,1714
+MCSDK/MCLib/Any/Inc/usart_aspep_driver_no_dma.h,header,source available,SLA0044 (Ultimate Liberty) header,2556
+MCSDK/MCLib/Any/Inc/virtual_bus_voltage_sensor.h,header,source available,SLA0044 (Ultimate Liberty) header,2519
+MCSDK/MCLib/Any/Inc/virtual_speed_sensor.h,header,source available,SLA0044 (Ultimate Liberty) header,7235
+MCSDK/MCLib/Any/Inc/zest.h,header,no licence header (package licence applies),none,4923
+MCSDK/MCLib/Any/Src/bus_voltage_sensor.c,C source,source available,SLA0044 (Ultimate Liberty) header,3365
+MCSDK/MCLib/Any/Src/circle_limitation.c,C source,source available,SLA0044 (Ultimate Liberty) header,4227
+MCSDK/MCLib/Any/Src/cmd_parser.c,C source,source available,SLA0044 (Ultimate Liberty) header,4048
+MCSDK/MCLib/Any/Src/cos_sin.c,C source,source available,SLA0044 (Ultimate Liberty) header,8838
+MCSDK/MCLib/Any/Src/data_scope.c,C source,source available,SLA0044 (Ultimate Liberty) header,7184
+MCSDK/MCLib/Any/Src/datalog.c,C source,source available,SLA0044 (Ultimate Liberty) header,11907
+MCSDK/MCLib/Any/Src/digital_output.c,C source,source available,SLA0044 (Ultimate Liberty) header,3028
+MCSDK/MCLib/Any/Src/enc_align_ctrl.c,C source,source available,SLA0044 (Ultimate Liberty) header,5734
+MCSDK/MCLib/Any/Src/encoder_speed_pos_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,14290
+MCSDK/MCLib/Any/Src/esc.c,C source,source available,SLA0044 (Ultimate Liberty) header,19491
+MCSDK/MCLib/Any/Src/feed_forward_ctrl.c,C source,source available,inline ST 5-clause licence (ST devices only),13530
+MCSDK/MCLib/Any/Src/fixpmath.c,C source,source available,SLA0044 (Ultimate Liberty) header,14719
+MCSDK/MCLib/Any/Src/flux_weakening_ctrl.c,C source,source available,SLA0044 (Ultimate Liberty) header,9016
+MCSDK/MCLib/Any/Src/gap_gate_driver_ctrl.c,C source,source available,SLA0044 (Ultimate Liberty) header,26501
+MCSDK/MCLib/Any/Src/hall_speed_pos_fdbk_sixstep.c,C source,source available,SLA0044 (Ultimate Liberty) header,26410
+MCSDK/MCLib/Any/Src/inrush_current_limiter.c,C source,source available,SLA0044 (Ultimate Liberty) header,5191
+MCSDK/MCLib/Any/Src/ipd_sixstep.c,C source,source available,inline ST 5-clause licence (ST devices only),13780
+MCSDK/MCLib/Any/Src/mathlib.c,C source,source available,SLA0044 (Ultimate Liberty) header,11415
+MCSDK/MCLib/Any/Src/max_torque_per_ampere.c,C source,source available,inline ST 5-clause licence (ST devices only),5707
+MCSDK/MCLib/Any/Src/mcpa.c,C source,source available,SLA0044 (Ultimate Liberty) header,13052
+MCSDK/MCLib/Any/Src/mcptl.c,C source,source available,SLA0044 (Ultimate Liberty) header,949
+MCSDK/MCLib/Any/Src/ntc_temperature_sensor.c,C source,source available,SLA0044 (Ultimate Liberty) header,6729
+MCSDK/MCLib/Any/Src/open_loop.c,C source,source available,SLA0044 (Ultimate Liberty) header,4511
+MCSDK/MCLib/Any/Src/otf_sixstep.c,C source,source available,inline ST 5-clause licence (ST devices only),14123
+MCSDK/MCLib/Any/Src/pid_regulator.c,C source,source available,SLA0044 (Ultimate Liberty) header,26696
+MCSDK/MCLib/Any/Src/pidreg_speed.c,C source,source available,SLA0044 (Ultimate Liberty) header,10870
+MCSDK/MCLib/Any/Src/pidregdqx_current.c,C source,source available,SLA0044 (Ultimate Liberty) header,13943
+MCSDK/MCLib/Any/Src/potentiometer.c,C source,source available,SLA0044 (Ultimate Liberty) header,6231
+MCSDK/MCLib/Any/Src/pqd_motor_power_measurement.c,C source,source available,SLA0044 (Ultimate Liberty) header,5058
+MCSDK/MCLib/Any/Src/profiler.c,C source,source available,SLA0044 (Ultimate Liberty) header,17587
+MCSDK/MCLib/Any/Src/profiler_dcac.c,C source,source available,SLA0044 (Ultimate Liberty) header,13914
+MCSDK/MCLib/Any/Src/profiler_fluxestim.c,C source,source available,SLA0044 (Ultimate Liberty) header,11446
+MCSDK/MCLib/Any/Src/profiler_impedest.c,C source,source available,SLA0044 (Ultimate Liberty) header,5558
+MCSDK/MCLib/Any/Src/pwm_curr_fdbk_ovm.c,C source,source available,SLA0044 (Ultimate Liberty) header,19719
+MCSDK/MCLib/Any/Src/r_divider_bus_voltage_sensor.c,C source,source available,SLA0044 (Ultimate Liberty) header,4741
+MCSDK/MCLib/Any/Src/ramp_ext_mngr.c,C source,source available,SLA0044 (Ultimate Liberty) header,9019
+MCSDK/MCLib/Any/Src/revup_ctrl.c,C source,source available,inline ST 5-clause licence (ST devices only),25441
+MCSDK/MCLib/Any/Src/revup_ctrl_sixstep.c,C source,source available,inline ST 5-clause licence (ST devices only),11440
+MCSDK/MCLib/Any/Src/speed_pos_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,10441
+MCSDK/MCLib/Any/Src/speed_pos_fdbk_sixstep.c,C source,source available,SLA0044 (Ultimate Liberty) header,7029
+MCSDK/MCLib/Any/Src/sto_cordic_speed_pos_fdbk.c,C source,source available,inline ST 5-clause licence (ST devices only),35890
+MCSDK/MCLib/Any/Src/sto_pll_speed_pos_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,33332
+MCSDK/MCLib/Any/Src/trajectory_ctrl.c,C source,source available,SLA0044 (Ultimate Liberty) header,18761
+MCSDK/MCLib/Any/Src/usart_aspep_driver_no_dma.c,C source,source available,SLA0044 (Ultimate Liberty) header,5673
+MCSDK/MCLib/Any/Src/virtual_bus_voltage_sensor.c,C source,source available,SLA0044 (Ultimate Liberty) header,2495
+MCSDK/MCLib/Any/Src/virtual_speed_sensor.c,C source,source available,SLA0044 (Ultimate Liberty) header,18319
+MCSDK/MCLib/C0xx/Inc/r3_c0xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,6706
+MCSDK/MCLib/C0xx/Src/r3_c0xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,41245
+MCSDK/MCLib/F0xx/Inc/r3_f0xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7168
+MCSDK/MCLib/F0xx/Src/r3_f0xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,41090
+MCSDK/MCLib/F3xx/Inc/ics_f30x_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,8060
+MCSDK/MCLib/F3xx/Inc/r3_1_f30x_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,10599
+MCSDK/MCLib/F3xx/Inc/r3_2_f30x_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,11881
+MCSDK/MCLib/F3xx/Src/ics_f30x_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,33931
+MCSDK/MCLib/F3xx/Src/r3_1_f30x_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,64010
+MCSDK/MCLib/F3xx/Src/r3_2_f30x_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,65447
+MCSDK/MCLib/F4xx/Inc/ics_f4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,8049
+MCSDK/MCLib/F4xx/Inc/r3_1_f4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7141
+MCSDK/MCLib/F4xx/Inc/r3_2_f4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,8786
+MCSDK/MCLib/F4xx/Src/ics_f4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,29916
+MCSDK/MCLib/F4xx/Src/r3_1_f4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,49544
+MCSDK/MCLib/F4xx/Src/r3_2_f4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,51144
+MCSDK/MCLib/F7xx/Inc/ics_f7xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,6312
+MCSDK/MCLib/F7xx/Inc/r3_1_f7xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7097
+MCSDK/MCLib/F7xx/Inc/r3_2_f7xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7454
+MCSDK/MCLib/F7xx/Src/ics_f7xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,29644
+MCSDK/MCLib/F7xx/Src/r3_1_f7xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,51085
+MCSDK/MCLib/F7xx/Src/r3_2_f7xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,52173
+MCSDK/MCLib/G0xx/Inc/r3_g0xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,6813
+MCSDK/MCLib/G0xx/Src/r3_g0xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,40785
+MCSDK/MCLib/G4xx/Inc/ics_g4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7495
+MCSDK/MCLib/G4xx/Inc/r3_1_g4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,12135
+MCSDK/MCLib/G4xx/Inc/r3_2_g4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,11738
+MCSDK/MCLib/G4xx/Inc/r3_3_g4xx_pwm_curr_fdbk.h,header,source available,inline ST 5-clause licence (ST devices only),16615
+MCSDK/MCLib/G4xx/Inc/stspin32g4.h,header,source available,SLA0044 (Ultimate Liberty) header,23839
+MCSDK/MCLib/G4xx/Src/ics_g4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,37310
+MCSDK/MCLib/G4xx/Src/r3_1_g4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,67358
+MCSDK/MCLib/G4xx/Src/r3_2_g4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,67184
+MCSDK/MCLib/G4xx/Src/stspin32g4.c,C source,source available,SLA0044 (Ultimate Liberty) header,28342
+MCSDK/MCLib/H5xx/Inc/r3_1_h5xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7849
+MCSDK/MCLib/H5xx/Inc/r3_2_h5xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,8378
+MCSDK/MCLib/H5xx/Src/r3_1_h5xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,54039
+MCSDK/MCLib/H5xx/Src/r3_2_h5xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,54728
+MCSDK/MCLib/H7xx/Inc/r3_2_h7xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,10879
+MCSDK/MCLib/H7xx/Src/r3_2_h7xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,61240
+MCSDK/MCLib/L4xx/Inc/ics_l4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,6865
+MCSDK/MCLib/L4xx/Inc/r3_1_l4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,7811
+MCSDK/MCLib/L4xx/Inc/r3_2_l4xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,8074
+MCSDK/MCLib/L4xx/Src/ics_l4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,31852
+MCSDK/MCLib/L4xx/Src/r3_1_l4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,54445
+MCSDK/MCLib/L4xx/Src/r3_2_l4xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,53494
+MCSDK/MCLib/U5xx/Inc/r3_1_u5xx_pwm_curr_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,9891
+MCSDK/MCLib/U5xx/Src/r3_1_u5xx_pwm_curr_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,62854
+MCSDK/MCLibACIM/Any/Inc/acim_ifoc.h,header,source available,inline ST 5-clause licence (ST devices only),5216
+MCSDK/MCLibACIM/Any/Inc/acim_lso_foc.h,header,source available,inline ST 5-clause licence (ST devices only),8829
+MCSDK/MCLibACIM/Any/Inc/acim_motor.h,header,source available,inline ST 5-clause licence (ST devices only),4620
+MCSDK/MCLibACIM/Any/Inc/acim_vf_control.h,header,source available,inline ST 5-clause licence (ST devices only),8082
+MCSDK/MCLibACIM/Any/Inc/circle_limitation.h,header,source available,SLA0044 (Ultimate Liberty) header,2094
+MCSDK/MCLibACIM/Any/Inc/flux_weakening_ctrl.h,header,source available,SLA0044 (Ultimate Liberty) header,8229
+MCSDK/MCLibACIM/Any/Inc/hall_speed_pos_fdbk.h,header,source available,SLA0044 (Ultimate Liberty) header,10428
+MCSDK/MCLibACIM/Any/Inc/mc_tuning.h,header,source available,SLA0044 (Ultimate Liberty) header,27477
+MCSDK/MCLibACIM/Any/Inc/pi_float_regulator.h,header,source available,SLA0044 (Ultimate Liberty) header,2000
+MCSDK/MCLibACIM/Any/Inc/pwm.h,header,source available,inline ST 5-clause licence (ST devices only),6053
+MCSDK/MCLibACIM/Any/Inc/pwm_common.h,header,source available,SLA0044 (Ultimate Liberty) header,2633
+MCSDK/MCLibACIM/Any/Inc/unit_conversions.h,header,source available,SLA0044 (Ultimate Liberty) header,1904
+MCSDK/MCLibACIM/Any/Src/acim_ifoc.c,C source,source available,SLA0044 (Ultimate Liberty) header,4079
+MCSDK/MCLibACIM/Any/Src/acim_lso_foc.c,C source,source available,SLA0044 (Ultimate Liberty) header,11463
+MCSDK/MCLibACIM/Any/Src/acim_vf_control.c,C source,source available,inline ST 5-clause licence (ST devices only),10551
+MCSDK/MCLibACIM/Any/Src/circle_limitation.c,C source,source available,SLA0044 (Ultimate Liberty) header,2788
+MCSDK/MCLibACIM/Any/Src/hall_speed_pos_fdbk.c,C source,source available,SLA0044 (Ultimate Liberty) header,26554
+MCSDK/MCLibACIM/Any/Src/pi_float_regulator.c,C source,source available,SLA0044 (Ultimate Liberty) header,3885
+MCSDK/MCLibACIM/Any/Src/pwm.c,C source,source available,inline ST 5-clause licence (ST devices only),6805
+MCSDK/MCLibACIM/Any/Src/unit_conversions.c,C source,source available,SLA0044 (Ultimate Liberty) header,4094
+MCSDK/STDRIVE102BP/Inc/stdrive102bp_driver.h,header,source available,SLA0044 (Ultimate Liberty) header,31431
+MCSDK/STDRIVE102BP/Src/stdrive102bp_driver.c,C source,source available,SLA0044 (Ultimate Liberty) header,49971
+MCSDK/STDRIVE102P/Inc/stdrive102p_driver.h,header,source available,SLA0044 (Ultimate Liberty) header,27685
+MCSDK/STDRIVE102P/Src/stdrive102p_driver.c,C source,source available,SLA0044 (Ultimate Liberty) header,44255
+MotorControl_Configs.xml,code generator configuration,no licence header (package licence applies),none,776864
+MotorControl_Modes.xml,code generator configuration,no licence header (package licence applies),none,231377
+ftl/acim_assign.ftl,code template (FreeMarker),no licence header (package licence applies),none,45
+ftl/common_assign.ftl,code template (FreeMarker),no licence header (package licence applies),none,8225
+ftl/common_fct.ftl,code template (FreeMarker),no licence header (package licence applies),none,15735
+ftl/foc_assign.ftl,code template (FreeMarker),no licence header (package licence applies),none,13412
+ftl/header.ftl,code template (FreeMarker),no licence header (package licence applies),none,528
+ftl/ip_assign.ftl,code template (FreeMarker),no licence header (package licence applies),none,34718
+ftl/ip_fct.ftl,code template (FreeMarker),no licence header (package licence applies),none,7398
+ftl/ip_macro.ftl,code template (FreeMarker),no licence header (package licence applies),none,615
+ftl/sixstep_assign.ftl,code template (FreeMarker),no licence header (package licence applies),none,1541
+libHSO/hso.h,header of binary library,no licence header (package licence applies),none,4394
+libHSO/impedcorr.h,header of binary library,no licence header (package licence applies),none,2552
+libHSO/libHSO.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),17462
+libHSO/libHSO.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),33420
+libHSO/libImpedCorr.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),9534
+libHSO/libImpedCorr.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),17124
+libHSO/libPolPulse.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),10688
+libHSO/libPolPulse.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),24338
+libHSO/libRsEst.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),17754
+libHSO/libRsEst.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),34176
+libHSO/libRsTemp.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),17298
+libHSO/libRsTemp.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),28548
+libHSO/libZEST_STM32G4_468_128K_2.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),3810
+libHSO/libZEST_STM32G4_468_128K_2.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),3810
+libHSO/libZeST_STM32G4_469_512K_2.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),3810
+libHSO/libZeST_STM32G4_469_512K_2.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),3810
+libHSO/libZeST_STM32G4_479_512K_2.a,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),3810
+libHSO/libZeST_STM32G4_479_512K_2.lib,binary only,closed (no source shipped),HSO high-sensitivity observer / auxiliary libs (author: Piak Electronic Design B.V.),3810
+libHSO/polpulse.h,header of binary library,no licence header (package licence applies),none,2937
+libHSO/revision.txt,header of binary library,no licence header (package licence applies),none,5
+libHSO/rsest.h,header of binary library,no licence header (package licence applies),none,7689
+libHSO/rstemp.h,header of binary library,no licence header (package licence applies),none,3020
+libHSO/zest.h,header of binary library,no licence header (package licence applies),none,4919
+libMP/libmp-G4-IAR_ARMv7-M.a,binary only,closed (no source shipped),"One Touch Tuning, Hall tuning, Self-Commutation Control (author: ST MC SDK team)",40916
+libMP/libmp-G4-MDK-ARM_ARMv7-M.a,binary only,closed (no source shipped),"One Touch Tuning, Hall tuning, Self-Commutation Control (author: ST MC SDK team)",36530
+libMP/libmp-IAR_ARMv7-M.a,binary only,closed (no source shipped),"One Touch Tuning, Hall tuning, Self-Commutation Control (author: ST MC SDK team)",41670
+libMP/libmp-IAR_ARMv8-M.a,binary only,closed (no source shipped),"One Touch Tuning, Hall tuning, Self-Commutation Control (author: ST MC SDK team)",41642
+libMP/libmp-MDK-ARM_ARMv7-M.a,binary only,closed (no source shipped),"One Touch Tuning, Hall tuning, Self-Commutation Control (author: ST MC SDK team)",36950
+libMP/libmp-MDK-ARM_ARMv8-M.a,binary only,closed (no source shipped),"One Touch Tuning, Hall tuning, Self-Commutation Control (author: ST MC SDK team)",36990
+templates/acim_lso_parameters.h.ftl,code template (FreeMarker),source available,inline ST 5-clause licence (ST devices only),3741
+templates/acim_motor_parameters.h.ftl,code template (FreeMarker),source available,inline ST 5-clause licence (ST devices only),5541
+templates/acim_vf_parameters.h.ftl,code template (FreeMarker),source available,inline ST 5-clause licence (ST devices only),3817
+templates/aspep.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,36384
+templates/aspep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,7239
+templates/bemf_ADC_fdbk_sixstep.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,50275
+templates/bemf_ADC_fdbk_sixstep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,16506
+templates/bus_voltage.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,1988
+templates/dac_ui.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9495
+templates/dac_ui.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,2495
+templates/drive_parameters_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,49933
+templates/drive_parameters_foc.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,48158
+templates/drive_parameters_sixstep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,39115
+templates/flash_parameters.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4541
+templates/hall_speed_pos_fdbk.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,34716
+templates/hall_speed_pos_fdbk.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,10450
+templates/hf_registers.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8387
+templates/hf_registers_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,5803
+templates/mc_api.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,66251
+templates/mc_api.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,17311
+templates/mc_api_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,32567
+templates/mc_api_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,12370
+templates/mc_app_hooks.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6514
+templates/mc_app_hooks.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,1982
+templates/mc_c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3044
+templates/mc_config_acim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,17585
+templates/mc_config_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4092
+templates/mc_config_common.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,15524
+templates/mc_config_common.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,7839
+templates/mc_config_foc.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,84960
+templates/mc_config_foc.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,28639
+templates/mc_config_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,18875
+templates/mc_config_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4835
+templates/mc_config_sixstep.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,19961
+templates/mc_config_sixstep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3684
+templates/mc_configuration_registers.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6263
+templates/mc_configuration_registers.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6622
+templates/mc_curr_ctrl.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,12505
+templates/mc_curr_ctrl.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,5387
+templates/mc_h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3006
+templates/mc_interface.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,64856
+templates/mc_interface.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,15544
+templates/mc_interface_acim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,45598
+templates/mc_interface_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11323
+templates/mc_interface_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,48587
+templates/mc_interface_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,15863
+templates/mc_math.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,17102
+templates/mc_math.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,21077
+templates/mc_math_acim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,23320
+templates/mc_math_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9043
+templates/mc_math_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,10743
+templates/mc_math_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3269
+templates/mc_parameters_acim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9220
+templates/mc_parameters_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,1645
+templates/mc_parameters_foc.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,149651
+templates/mc_parameters_foc.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,23713
+templates/mc_parameters_sixstep.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,23071
+templates/mc_parameters_sixstep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,2383
+templates/mc_perf.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,14858
+templates/mc_perf.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3731
+templates/mc_polpulse.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9579
+templates/mc_potentiometer.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4247
+templates/mc_potentiometer.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,2377
+templates/mc_stm_types.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,16438
+templates/mc_tasks.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,60851
+templates/mc_tasks.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,5576
+templates/mc_tasks_acim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,48264
+templates/mc_tasks_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,2478
+templates/mc_tasks_foc.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,121274
+templates/mc_tasks_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,56844
+templates/mc_tasks_sixstep.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,38894
+templates/mc_testenv.h.ftl,code template (FreeMarker),no licence header (package licence applies),none,23524
+templates/mc_testenv_6step.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,14048
+templates/mc_type.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,29087
+templates/mcp.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,13623
+templates/mcp_config.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9566
+templates/mcp_config.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4462
+templates/oversampling.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8412
+templates/parameters_conversion_acim.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,10533
+templates/parameters_conversion_c0xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3103
+templates/parameters_conversion_f0xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3844
+templates/parameters_conversion_f30x.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11295
+templates/parameters_conversion_f4xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,5494
+templates/parameters_conversion_f7xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3573
+templates/parameters_conversion_foc.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,57109
+templates/parameters_conversion_g0xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3583
+templates/parameters_conversion_g4xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11156
+templates/parameters_conversion_h5xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3619
+templates/parameters_conversion_h7xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8089
+templates/parameters_conversion_l4xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,2609
+templates/parameters_conversion_sixstep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,28120
+templates/parameters_conversion_u5xx.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4089
+templates/pfc.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,39028
+templates/pfc.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,14805
+templates/pfc_parameters.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3810
+templates/pmsm_motor_parameters.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8510
+templates/power_stage_parameters.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,10797
+templates/profiler.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,18628
+templates/profiler_dcac.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,17019
+templates/profiler_dcac.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,5780
+templates/profiler_fluxestim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,12124
+templates/profiler_types.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4287
+templates/pwm_common.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6148
+templates/pwm_common.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,2701
+templates/pwm_curr_fdbk.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,34464
+templates/pwm_curr_fdbk.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,21176
+templates/pwm_curr_fdbk_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,22460
+templates/pwm_curr_fdbk_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,20551
+templates/pwmc_sixstep.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,29253
+templates/pwmc_sixstep.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,10415
+templates/r1_ps_4ch_pwm_curr_fdbk.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,56088
+templates/r1_ps_4ch_pwm_curr_fdbk.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11216
+templates/r1_ps_pwm_curr_fdbk.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,69095
+templates/r1_ps_pwm_curr_fdbk.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,12108
+templates/r3_g4xx_pwm_curr_fdbk_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,44417
+templates/r3_g4xx_pwm_curr_fdbk_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11079
+templates/register_interface.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,21242
+templates/register_interface_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,15211
+templates/regular_conversion_manager.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,22422
+templates/regular_conversion_manager.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6555
+templates/rsdc_est.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9501
+templates/rsdc_est.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,4553
+templates/speed_duty_ctrl.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,18822
+templates/speed_duty_ctrl.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,23206
+templates/speed_pos_fdbk_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,21764
+templates/speed_pos_fdbk_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8936
+templates/speed_potentiometer.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,10768
+templates/speed_torq_ctrl.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,22734
+templates/speed_torq_ctrl.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11974
+templates/speed_torq_ctrl_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,16052
+templates/speed_torq_ctrl_hso.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6384
+templates/stdrive102bp_cfg.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,16185
+templates/stdrive102p_cfg.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,11137
+templates/stlink_mcptl.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,13547
+templates/stlink_mcptl.h.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,3006
+templates/stm32_mc_common_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,38933
+templates/stm32c0xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8382
+templates/stm32c0xx_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9030
+templates/stm32f0xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6955
+templates/stm32f0xx_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8674
+templates/stm32f30x_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,18122
+templates/stm32f30x_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,19232
+templates/stm32f4xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,14259
+templates/stm32f4xx_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,15013
+templates/stm32f7xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8114
+templates/stm32g0xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8121
+templates/stm32g0xx_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9018
+templates/stm32g4xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,19639
+templates/stm32g4xx_mc_it_acim.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,16174
+templates/stm32g4xx_mc_it_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,5776
+templates/stm32g4xx_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,19823
+templates/stm32h5xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,13122
+templates/stm32h5xx_mc_sixstep_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,6347
+templates/stm32h7xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8369
+templates/stm32l4xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,8310
+templates/stm32u5xx_mc_foc_it.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,9381
+templates/sync_registers.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,95890
+templates/sync_registers_hso.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,48084
+templates/usart_aspep_driver.c.ftl,code template (FreeMarker),source available,SLA0044 (Ultimate Liberty) header,7728

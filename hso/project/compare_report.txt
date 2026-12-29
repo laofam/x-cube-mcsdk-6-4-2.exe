@@ -1,0 +1,8 @@
+DIFFER .debug_str                          2113 /  2113 bytes, 2 differing bytes
+DIFFER .comment                              69 /    69 bytes, 1 differing bytes
+sections identical: 140, different: 2 (of 142)
+symbols identical (148)
+line-table entries (file,line) with differing columns: 0 of 148
+DIE #0: orig ('compile_unit', '../source/hso/source\\\\hso.c', None, None, None, None, None, None) | built ('compile_unit', '../source/hso/source/hso.c', None, None, None, None, None, None)
+DWARF DIEs differing: 1 (counts 271 / 271)
+whole file: 32168 / 32168 bytes, 3 differing bytes -> different

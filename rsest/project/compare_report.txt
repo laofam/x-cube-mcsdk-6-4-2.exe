@@ -1,0 +1,8 @@
+DIFFER .debug_str                          2316 /  2316 bytes, 2 differing bytes
+DIFFER .comment                              69 /    69 bytes, 1 differing bytes
+sections identical: 150, different: 2 (of 152)
+symbols identical (145)
+line-table entries (file,line) with differing columns: 0 of 151
+DIE #0: orig ('compile_unit', '../source/rsest/source\\\\rsest.c', None, None, None, None, None, None) | built ('compile_unit', '../source/rsest/source/rsest.c', None, None, None, None, None, None)
+DWARF DIEs differing: 1 (counts 306 / 306)
+whole file: 33076 / 33076 bytes, 3 differing bytes -> different
