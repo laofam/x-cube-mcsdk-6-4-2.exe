@@ -1,0 +1,89 @@
+name: Unzip release asset into repo root
+
+on:
+  workflow_dispatch:
+    inputs:
+      asset_url:
+        description: "zip 直链（公开仓库无需 token）"
+        required: true
+        default: "https://github.com/laofam/x-cube-mcsdk-6-4-2.exe/releases/download/6.4.2/mcsdk_binary_rebuild_v26.zip"
+      flatten:
+        description: "zip 若只含一层同名目录则展开"
+        type: boolean
+        default: true
+      commit_message:
+        description: "提交信息"
+        default: "chore: 解压 mcsdk_binary_rebuild_v26 到仓库根目录"
+
+permissions:
+  contents: write          # 没有 contents:write，git push 会 Permission denied
+
+concurrency:
+  group: unzip-release-once
+  cancel-in-progress: true
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # 推送时需要完整引用
+
+      - name: Download asset
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 --retry-delay 5 \
+            -A "Mozilla/5.0 (github-actions unzip)" \
+            -o asset.zip \
+            "${{ inputs.asset_url }}"
+          ls -lh asset.zip
+          echo "--- 压缩包前 20 条条目 ---"
+          unzip -l asset.zip | head -20
+
+      - name: Unzip into repo root
+        run: |
+          set -euo pipefail
+          rm -rf _x && mkdir -p _x
+          unzip -q -o asset.zip -d _x
+
+          # 防止 zip 里夹带 .git 覆盖掉仓库历史
+          if [ -e _x/.git ]; then
+            echo "::warning::zip 内含 .git，已忽略"
+            rm -rf _x/.git
+          fi
+
+          # 若解压后只有一个目录，则把它展开到根
+          if [ "${{ inputs.flatten }}" = "true" ] && [ "$(ls -A _x | wc -l)" -eq 1 ] && [ -d "_x/$(ls -A _x)" ]; then
+            inner="_x/$(ls -A _x)"
+            echo "检测到单层目录：$inner，展开其内容"
+            shopt -s dotglob nullglob
+            mv "$inner"/* _x/
+            rmdir "$inner"
+          fi
+
+          shopt -s dotglob nullglob
+          cp -R _x/* .              # 覆盖同名文件，不删除仓库中其他文件
+          rm -rf _x asset.zip
+
+          echo "--- 根目录内容 ---"
+          ls -la
+
+      - name: Preview changes
+        run: |
+          git add -A
+          git status --short | head -50
+          git diff --cached --stat | tail -5
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "${{ inputs.commit_message }}"
+          git push origin HEAD:"${{ github.ref_name }}"
